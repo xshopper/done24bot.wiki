@@ -10,6 +10,7 @@ instagram - and what this task do
 ## javascript Code
 The code is javascript, if you return any variable it can be used in the subsequent tasks (see Return)
 
+You can use the app['jobExec'] , app['args'], app['puppeteer'] objects
 
 ## Return
 
