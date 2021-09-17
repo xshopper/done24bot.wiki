@@ -3,7 +3,7 @@ Welcome to the done24bot wiki.
 This small doc is helps you to understand how this application works
 ## For Users
 
-Please download the latest release of the application from the releases.
+Please download the latest release of the application from the [releases](/xshopper/done24bot_v3/releases).
 Start the application and wait a bit. At the first start it will download the chrome for execution
 
 Search for an execution plan like this: 
