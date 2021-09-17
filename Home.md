@@ -11,7 +11,7 @@ And start the process.
 
 This script will do something :) ... TBD
 
-You can see the history of your executed scripts in the [Execution history](Execution history)
+You can see the history of your executed scripts in the [Execution History](Execution History)
 
 ## For Developers
 
